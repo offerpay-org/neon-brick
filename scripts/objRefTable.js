@@ -14,6 +14,7 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Spritefont2,
 		C3.Plugins.LocalStorage,
 		C3.Plugins.TiledBg,
+		C3.Plugins.Browser,
 		C3.Plugins.System.Cnds.IsGroupActive,
 		C3.Plugins.System.Cnds.OnLayoutStart,
 		C3.Behaviors.Bullet.Acts.SetSpeed,
@@ -68,6 +69,7 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.System.Acts.SetTimescale,
 		C3.Plugins.System.Cnds.Else,
 		C3.Plugins.Sprite.Cnds.CompareY,
+		C3.Plugins.Browser.Acts.GoToURL,
 		C3.Behaviors.Sin.Acts.SetEnabled,
 		C3.Plugins.System.Cnds.LayerVisible,
 		C3.Plugins.Audio.Acts.SetVolume,
@@ -167,6 +169,7 @@ self.C3_JsPropNameTable = [
 	{Indicator_Effect: 0},
 	{Colision_Bars: 0},
 	{Sprite: 0},
+	{Browser: 0},
 	{Bricks_Cout: 0},
 	{Uid_Destroied: 0},
 	{Stages_Open: 0},
@@ -216,5 +219,6 @@ self.InstanceType = {
 	Help_Object: class extends self.ISpriteInstance {},
 	Indicator_Effect: class extends self.ISpriteInstance {},
 	Colision_Bars: class extends self.ISpriteInstance {},
-	Sprite: class extends self.ISpriteInstance {}
+	Sprite: class extends self.ISpriteInstance {},
+	Browser: class extends self.IInstance {}
 }
